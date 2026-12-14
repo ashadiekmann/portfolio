@@ -1,9 +1,16 @@
 [
   {
-    "title": "UC San Diego Surface Lot Parking Dashboard",
+    "title": "UC San Diego Parking Inventory Dashboard",
     "year": 2026,
-    "image": "https://ashadiekmann.github.io/portfolio/images/arcgis.jpg",
-    "description": "Built for UC San Diego Transportation Services and highlighted to campus leadership, including the Vice Chancellor. With my team, mapped every surface-lot parking space on campus, then used ArcGIS Pro, ArcGIS Online, and ArcGIS Dashboards to design an interactive dashboard that breaks down all 12,718 spaces by area, lot, permit type, and time limit."
+    "image": "https://ashadiekmann.github.io/portfolio/images/parking-dashboard.jpg",
+    "description": "Built for UC San Diego Transportation Services and highlighted to campus leadership, including the Vice Chancellor. With my team, mapped campus parking in ArcGIS, then designed an interactive dashboard covering nearly 21,000 spaces across surface lots and parking structures, with filters by area, permit type, and time limit."
+  },
+  {
+    "title": "Born in 2026: Who Will Live Through More Extreme Heat?",
+    "year": 2026,
+    "image": "https://ashadiekmann.github.io/portfolio/images/born-in-2026.png",
+    "description": "Team scrollytelling project where I led the creative and interactive design. Turns a massive CMIP6 climate dataset into an interactive warming map, emissions toggle, and animated charts showing that a child born in the Amazon today could face extreme heat on half of all days by 2086 under high emissions.",
+    "url": "https://wona-evelyn.github.io/dsc106-final-project/"
   },
   {
     "title": "Gram for Gram: The Sugar in 'Better-for-You' Foods",
